@@ -17,7 +17,7 @@ java {
 
 dependencies {
     testImplementation(libs.junit.jupiter)
-    testRuntimeOnly(libs.junit.platform.launcher)
+    testRuntimeOnly(libs.junit.launcher)
 }
 
 tasks.test {
