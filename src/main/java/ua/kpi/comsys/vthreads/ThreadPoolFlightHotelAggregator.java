@@ -13,7 +13,7 @@ import java.util.concurrent.TimeUnit;
 public class ThreadPoolFlightHotelAggregator implements FlightHotelAggregator, AutoCloseable {
 
     private final ThreadPoolExecutor executor = new ThreadPoolExecutor(
-            10, 10, 0, TimeUnit.MILLISECONDS, new LinkedBlockingQueue<>());
+            100, 100, 0, TimeUnit.MILLISECONDS, new LinkedBlockingQueue<>());
 
     @Override
     public AggregatedResult aggregateOffers(SearchQuery query) {
